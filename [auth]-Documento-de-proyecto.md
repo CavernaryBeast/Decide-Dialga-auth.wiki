@@ -130,8 +130,8 @@ Desglose por miembro y algunos enlaces que van a ayudar
   - **Tests:**
   - **Issues**: 13 - [Issues resueltas](https://github.com/decide-dialga/decide/issues?q=is%3Aissue+is%3Aclosed+assignee%3ACavernaryBeast)
 - **Miembro del equipo:** [Guerrero Suarez, Francisco Ramón](https://github.com/orgs/decide-dialga/people/fraguerrero)
-  - **Incremento:** Ampliación del modelo de User de Auth de Django para soportar emails usados para autenticación con redes sociales,  Adaptación del formulario de registro para incluir emails de redes sociales
-  - **Horas**: 27 horas (20+0+3+4)
+  - **Incremento:** Ampliación del modelo de User de Auth de Django para soportar emails usados para autenticación con redes sociales,  Adaptación del formulario de registro para incluir emails de redes sociales, Adaptador para poder cruzar las cuentas públicas de email de redes sociales con las cuentas de email del usuario local para unificarlas en una misma persona (M4)
+  - **Horas**: 71 horas
   - **Commits**: 10 [Historial commits](https://github.com/decide-dialga/decide/commits?author=fraguerrero), [Historial commits M4](https://github.com/CavernaryBeast/Decide-Dialga-auth/commits/develop?author=fraguerrero)
   - **LoC**: 226
   - **Tests:** 02
