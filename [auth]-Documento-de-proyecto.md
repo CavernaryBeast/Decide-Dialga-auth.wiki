@@ -132,8 +132,8 @@ Desglose por miembro y algunos enlaces que van a ayudar
 - **Miembro del equipo:** [Guerrero Suarez, Francisco Ramón](https://github.com/orgs/decide-dialga/people/fraguerrero)
   - **Incremento:** Ampliación del modelo de User de Auth de Django para soportar emails usados para autenticación con redes sociales,  Adaptación del formulario de registro para incluir emails de redes sociales
   - **Horas**: 27 horas (20+0+3+4)
-  - **Commits**: 8 [Historial commits](https://github.com/decide-dialga/decide/commits?author=fraguerrero)
-  - **LoC**: +180
+  - **Commits**: 10 [Historial commits](https://github.com/decide-dialga/decide/commits?author=fraguerrero)
+  - **LoC**: 226
   - **Tests:** 02
   - **Issues:** 04 [Historial de issues](https://github.com/decide-dialga/decide/issues?utf8=✓&q=is%3Aissue+assignee%3Afraguerrero+)
 - **Miembro del equipo:** [Toro Ferreira, Francisco Javier](https://github.com/orgs/decide-dialga/people/JaviToro)  
