@@ -1,4 +1,4 @@
-# Decide-Dialga-Autneticación
+# Decide-Dialga-Autenticación
 * Grupo 18
 * ID de opera: [158](http://opera.eii.us.es/egc/public/trabajo/ver/id/158)
 * Curso escolar: 2019/2020
@@ -10,9 +10,9 @@
 | ------------------------------------------------------------ | ------------------------------------ | ----------- |
 | [Ramírez Villalba, Fernando](https://github.com/orgs/decide-dialga/people/fhera)       | Desarrollador                        | 10          |
 | [Flores Cabra, Raimundo](https://github.com/orgs/decide-dialga/people/CavernaryBeast) | Desarrollador, revisor y coordinador | 10          |
-| [Guerrero Suarez, Francisco Ramón](https://github.com/orgs/decide-dialga/people/fraguerrero) | Desarrollador                        | 8           |
-| [Toro Ferreira, Francisco Javier](https://github.com/orgs/decide-dialga/people/JaviToro) | Desarrollador                        | 4           |
-| [Rosado Bornes, Victor](https://github.com/orgs/decide-dialga/people/SiiNerGia) | Desarrollador                        | 0           |
+| [Guerrero Suarez, Francisco Ramón](https://github.com/orgs/decide-dialga/people/fraguerrero) | Desarrollador                        | 10           |
+| [Toro Ferreira, Francisco Javier](https://github.com/orgs/decide-dialga/people/JaviToro) | Desarrollador                        | 10           |
+| [Rosado Bornes, Victor](https://github.com/orgs/decide-dialga/people/SiiNerGia) | Desarrollador                        | 10           |
 
 
 ## Enlaces de interés:
