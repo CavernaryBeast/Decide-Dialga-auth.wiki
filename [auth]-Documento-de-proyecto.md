@@ -54,8 +54,8 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento
 [Ramírez Villalba, Fernando](https://github.com/orgs/decide-dialga/people/fhera) | 51 | 09 | +339 | 04 | 06 | Crear el template base para la ruta por defecto, Nueva interfaz de login para adaptarla a la librería allauth, Integración de nuestro login con el módulo de booth. 
 [Flores Cabra, Raimundo](https://github.com/orgs/decide-dialga/people/CavernaryBeast) | 50 | 08 | +161 -250 | 00 | 06 | Implementación del backend y de una interfaz de login y signup básica, Integración de GitHub con nuestro login. 
 [Guerrero Suarez, Francisco Ramón](https://github.com/orgs/decide-dialga/people/fraguerrero) | 42 | 08 | +180 | 02 | 04 | Ampliación del modelo de User de Auth de Django para soportar emails usados para autenticación con redes sociales,  Adaptación del formulario de registro para incluir emails de redes sociales 
-[Toro Ferreira, Francisco Javier](https://github.com/orgs/decide-dialga/people/JaviToro) | 10 | 08      | 40 | 00 | 00 | Implementación de inicio de sesión usando Facebook. 
-[Rosado Bornes, Victor](https://github.com/orgs/decide-dialga/people/SiiNerGia) | 30 | 15 | +150 | 00 | 08 | Descripción breve 
+[Toro Ferreira, Francisco Javier](https://github.com/orgs/decide-dialga/people/JaviToro) | 40 | 20 | +140 | 00 | 08 | Implementación de inicio de sesión usando Google y Twitter. Creación de una página donde el usuario con sesión iniciada puede consultar los datos de su cuenta. Mejoras de visualización de datos de autenticación. 
+[Rosado Bornes, Victor](https://github.com/orgs/decide-dialga/people/SiiNerGia) | 40 | 15 | +150 | 00 | 08 | Implementación de inicio de sesión usando Facebook, Reddit y GitHub. 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 ### 2.1.- Evidencias de los indicadores
