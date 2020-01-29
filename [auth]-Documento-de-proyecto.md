@@ -135,7 +135,7 @@ Desglose por miembro y algunos enlaces que van a ayudar
   - **Commits**: 10 [Historial commits](https://github.com/decide-dialga/decide/commits?author=fraguerrero), [Historial commits M4](https://github.com/CavernaryBeast/Decide-Dialga-auth/commits/develop?author=fraguerrero)
   - **LoC**: 226
   - **Tests:** 02
-  - **Issues:** 04 [Historial de issues](https://github.com/decide-dialga/decide/issues?utf8=✓&q=is%3Aissue+assignee%3Afraguerrero+)
+  - **Issues:** 06 [Issues resueltas](https://github.com/decide-dialga/decide/issues?utf8=✓&q=is%3Aissue+assignee%3Afraguerrero+), [Issues resueltas M4](https://github.com/CavernaryBeast/Decide-Dialga-auth/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Afraguerrero+)
 - **Miembro del equipo:** [Toro Ferreira, Francisco Javier](https://github.com/orgs/decide-dialga/people/JaviToro)  
   - **Incremento:** Implementación de inicio de sesión usando Facebook.  
   - **Horas**: 60 horas
