@@ -34,7 +34,7 @@ Acta correspondiente a la primera reunión celebrada donde se constituye los int
      * Acuerdo 2019-1.A3: Se acuerda las sanciones que se tomarán en caso de incumplimiento de los establecido.
      * Acuerdo 2019-1.A4: Se sanciona la inactividad en los canales internos del equipo de manera injustificada: el coordinador del equipo deberá ponerse en contacto con dicho miembro y exigir más responsabilidad por su parte.
      * Acuerdo 2019-1.A5: No asistencia a las reuniones convocadas por el coordinador del equipo: el coordinador deberá ponerse en contacto con dicho miembro para solventar la situación de cara a que no se repita en un futuro.
-     * Acuerdo 2019-1.A6: Falta de implicación por parte del miembro del equipo en las tareas asignadas al mismo: el coordinador hablará con dicho integrante del grupo,y en caso de no estar justificado o no justificarlo de una manera convincente, contará como infracción.
+     * Acuerdo 2019-1.A6: Falta de implicación por parte del miembro del equipo en las tareas asignadas al mismo: el coordinador hablará con dicho integrante del grupo, y en caso de no estar justificado o no justificarlo de una manera convincente, contará como infracción.
 
 ## ACTA 2019-02
 Reunión en la que discutimos aspectos de autenticación del proyecto a través de Discord.
@@ -65,7 +65,7 @@ Reunión en la que discutimos aspectos de seguridad del proyecto a través de Di
   * Acuerdo 2019-5.A1: Se acuerda la implementación de un doble login para acceder a las votaciones
 
 ## ACTA 2019-06
-Reunión presencial donde se revisa laimplicación de cada miembro del equipo.
+Reunión presencial donde se revisa la implicación de cada miembro del equipo.
 
 * Asistentes: Toro Ferreira, Francisco Javier; Ramirez Villalba, Francisco José; Guerrero Suarez, Francisco Ramón; Rosado Bornes, Victor; Flores Cabra, Raimundo.
 * Acuerdos tomados:
