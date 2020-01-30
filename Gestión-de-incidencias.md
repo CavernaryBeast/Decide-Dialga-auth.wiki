@@ -69,10 +69,12 @@ Estos plazos indican el tiempo máximo que transcurre desde que se crea la incid
 ## Alcance de las incidencias
 
 En cuanto al alcance, distinguimos dos tipos de incidencias: las que afectan al código de la aplicación (errores de código) y las que no (incidencias de documentación, errores de configuración docker, etc.). La persona que cree la incidencia debe clasificar su alcance correctamente para que pueda ser procesada de manera ágil.
+* **Errores o mejoras:** Primero se categoriza si la incidencia es referente a una mejora del proyecto, o si es relacionada con algún error mediante las etiquetas de enhancement o bug.
 
 _Decide_ esta compuesto por pequeños módulos. Las incidencias que afectan al código pueden hacerlo en uno o varios de esos módulos:
 * **Módulos huérfanos:** son aquellos módulos que no están directamente mantenidos por ninguno de los equipos: ![Orphan modules](https://github.com/decide-dialga/decide/blob/voting/resources/orphan_modules.png)
 * **Módulos activos:** son aquellos módulos que sí están directamente mantenidos por alguno de los equipos: ![Active modules](https://github.com/decide-dialga/decide/blob/voting/resources/active_modules.png)
+
 
 Las incidencias que no afectan al código directamente solo tienen una posible etiqueta: _other_. Esta aparece en color rosa claro.
 
