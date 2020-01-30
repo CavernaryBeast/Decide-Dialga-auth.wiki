@@ -20,7 +20,7 @@ En caso de que se necesite cambiar código de otros equipos no mencionados en es
 ##  Plantilla para los commits, pull requests
 
 ```
-[<tipo>](<equipo>) <Titulo>
+[<tipo>] <Titulo>
 # Línea en blanco
 <Descripción>
 # Línea en blanco
@@ -34,15 +34,18 @@ En caso de que se necesite cambiar código de otros equipos no mencionados en es
   - **style:** Formateo, falta de `;` por ejemplo, pero sin cambios en el código.
   - **refactor:** Refactorización del código.
   - **test:** Nuevos tests, refactorizar los existentes. Sin cambios en el código de producción.
-- **Equipo:** Los valores permitidos serán:
-  - **auth:** Para el equipo de autorización.
-  - **voting:** Para el equipo de votación.
-  - **postproc:** Para el equipo de post procesado.
-  - **vis:** Para el equipo de visualización.
-  - **all:**  Cuando se realice un pull request desde la rama develop a la rama master.
 - **Titulo:** Breve y conciso. Expresa la idea general en una línea. Preferencia por participios, infinitivos y sustantivos.
 - **Descripción:** *Campo opcional.* Debe contar con un nivel de detalle suficiente como para que los demás miembros puedan comprender los cambios realizados.
 - **Pie:** *Campo opcional.* Indicar las incidencias que se cierran usando el prefijo ***Closes*** y el número de la incidencia precedido por la *#*. Como ejemplo `Closes #431`. Si hay más de una `Closes #231, #132`.
+
+Anteriormente al M4, también se incluía una etiqueta referente al equipo. En este M4, al ser solo el equipo de Auth, dicha etiqueta no se ha usado. Seguía el siguiente formato:
+
+> - **Equipo:** Los valores permitidos serán:
+>  - **auth:** Para el equipo de autorización.
+>  - **voting:** Para el equipo de votación.
+>  - **postproc:** Para el equipo de post procesado.
+>  - **vis:** Para el equipo de visualización.
+>  - **all:**  Cuando se realice un pull request desde la rama develop a la rama master.
 
 ## Pull-request de subsistema a develop: 
 Los coordinadores crearán los pull-request a develop y asignarán a estos dos revisores del equipo del subsistema en cuestión.
