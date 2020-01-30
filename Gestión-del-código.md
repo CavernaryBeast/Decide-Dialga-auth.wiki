@@ -2,6 +2,8 @@
 
 El repositorio se va a dividir en ramas, de forma que quedaría:
 
+### Hasta el M3:
+
 ![Gráfica de cómo quedarían las ramas de todos los equipos](https://github.com/decide-dialga/decide/blob/master/resources/Branches.png)
 
 - **master**: Nadie podrá realizar commits directamente en esta rama. Únicamente se permitirán *Pull Requests* desde la rama develop una vez que se estabilicen todos los cambios.
@@ -16,6 +18,15 @@ El repositorio se va a dividir en ramas, de forma que quedaría:
 La persona encargada de realizar la característica pertinente tendrá que hacer una solicitud mediante pull-request a su coordinador del subsistema. Una vez esta persona, o aquellas encargada de comprobar los pull-request, hayan verificado dicha petición, el coordinador realizará el merge a la rama correspondiente a su subsistema. Para ramas generales como develop y master, habrá consenso entre los distintos coordinadores para ver quien realiza dichas mezclas.
 
 En caso de que se necesite cambiar código de otros equipos no mencionados en este documento se realizarán siguiendo los mismos patrones.
+
+### En el M4:
+
+Al trabajar solo como equipo de Auth, se dejan de usar las ramas de auth, voting, postproc y vic, quedando tan solo master, develop y las ramas correspondientes a cada funcionalidad o cambio, que parten de esta última.
+
+- **master**: Nadie podrá realizar commits directamente en esta rama. Únicamente se permitirán *Pull Requests* desde la rama develop una vez que se estabilicen todos los cambios.
+- **develop**: Rama para concentrar todos los cambios de las distintas funcionalidades y cambios. Una vez se estabilicen pasaran a la rama master para posteriormente realizar una nueva versión.
+
+En cuanto a los pull request; en esta ocasión, cada desarrollador será el encargado de realizarlo, verificarlo y hacer el merge a la rama develop desde cada una de sus ramas de funcionalidad o cambio. Para llegar a master, en cambio, la solicitud tendrá que ser verificada por el coordinador, quien incluirá los cambios en esta última rama.
 
 ##  Plantilla para los commits, pull requests
 
