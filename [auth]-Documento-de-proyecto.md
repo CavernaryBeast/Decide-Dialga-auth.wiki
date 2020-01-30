@@ -189,7 +189,17 @@ Los cambios que hemos realizado son:
 
 ## 5.- Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
+En el equipo de decide-dialga-auth hemos seguido el way of working que ha sido acordado con el resto de equipos de los otros susbsistemas con los que nos hemos integrado.
+
+Básicamente, cada equipo tiene cierta autonomía en el desarrollo de los incrementos funcionales pertenecientes a cada subsistema, pero considerándose unas fechas determinadas en las que se congelan las ramas para subir nuevos cambios, y en la que se inicia una fase de integración de los diferentes subsistemas.
+Proceso de consolidación de incremento funcional
+1-	Se hace checkout de la rama develop a una nueva rama local usando como nombre de la rama algún termino que sugiera la nueva feaure a desarrollar, en el siguiente formato: feature-auth/<feature_name>.
+2-	Se desarrolla el incremento funcional y se hace push de la rama local al repositorio de decide-dialga.
+3-	Nuestro coordinador, Raimundo, es notificado sobre la nueva funcionalidad para mergear en la rama develop.
+4-	El coordinador realiza Pull Request de la rama conteniendo la nueva funcionalidad a la rama develop.
+
+Todo el proceso de desarrollo está prácticamente automatizado con una pipeline de integración continua con Travis CI, Codacy, Heroku.
+
 
 ## 6.- Entorno de desarrollo
 Se han usado maquinas con sistemas operativos basados en Unix (principalmente Ubuntu en su versión mas reciente o macOS) y Visual Studio Code como IDE. Cada maquina tiene instalada Python 3.6. Para comenzar el desarrollo del proyecto lo primero que es necesario es copiar el repositorio de GitHub del proyecto en la maquina del usuario, esto se puede hacer mediante el comando ``` git clone ```. Una vez que tenemos el repositorio en local, con Visual Studio, abrimos la carpeta del repositorio. Lo primero que deberíamos de hacer llegados a este punto es crearnos un entorno virtual de Python para poder trabajar en un entorno aislado. Esto se puede hacer mediante el comando ```python3 -m venv <myenvname> ```. Una vez creado el entorno virtual, para empezar a trabajar en él debemos de activarlo. Para ello, nos vamos a la carpeta del entorno virtual que hemos creado con ```cd <myenv> ``` y una vez ahí, ```source bin/activate``` y ya tendríamos el entorno virtual activado. Ya podríamos instalar en el sistema de Python cosas sin que afecten a la version general del sistema.
