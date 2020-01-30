@@ -237,7 +237,19 @@ Una vez aquí, ya podríamos lanzar la aplicación mediante el comando ```./mana
 ### [Gestión de liberaciones, despliegue y entregas](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-liberaciones,-despliegue-y-entregas)
 
 ## 11.- Ejercicio de propuesta de cambio
-se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+
+A continuación se va a describir como seria el proceso para presentar una propuesta de cambio a alguna parte del sistema.
+
+Primero, el desarrollador con la idea hablaría con el responsable pertinente para presentarle la idea.
+Si esta idea es aceptada por el responsable, pasaríamos a plasmar los datos en github.
+
+El desarrollador que tuvo la idea inicial, abriría una nueva issue sobre la propuesta de cambio. Esta issue debería de seguir el formato establecido para las issues del proyecto. Es importante que se utilicen las etiquetas pertinentes para la issue para así poder localizarla mas fácilmente en el futuro. Vamos a suponer que la persona responsable de realizar ese cambio es el mismo desarrollador que tuvo la idea, entonces se asigna el mismo a esa issue. En el tablero de github projects, habría que añadirla a un milestone concreto en la columna de TO DO.
+
+Una vez hecho esto, y para empezar a trabajar en la misma, en desarrollador asignado creara una rama con la estructura auth-feature/nombreDeLaIssue sobre la que trabajar en esta nueva funcionalidad o modificación.
+Cuando comience a trabajar en la misma, moverá la tarjeta de la columna TO DO a la columna IN PROGRESS.
+
+Una vez terminada la implementación de codigo, se haría un pull request desde la rama creada para el desarrollo de la issue hasta la rama develop, y se asigna como revisor del pull request al encargado/coordinador correspondiente.
+Este encargado revisara el pullrequest, y si es correcto y no surge ningún inconveniente, hará el merge y cerrara la issue correspondiente.
 
 ## 12.- Conclusiones y trabajo futuro
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
