@@ -142,12 +142,12 @@ Desglose por miembro y algunos enlaces que van a ayudar
   - **Tests:** 00
   - **Issues:** Resueltas 00, Asignadas 02 - [Historial de issues](https://github.com/decide-dialga/decide/issues?q=is%3Aissue+is%3Aclosed+assignee%3AJaviToro)
 - **Miembro del equipo:** [Rosado Bornes, Victor](https://github.com/orgs/decide-dialga/people/SiiNerGia)
-  - **Incremento:** –
-  - **Horas**: –
-  - **Commits**: –
-  - **LoC**:  –
-  - **Tests**: –
-  - **Issues**: 03?? - [Historial de issues](https://github.com/decide-dialga/decide/issues?q=is%3Aissue+is%3Aclosed+assignee%3ASiiNerGia)
+  - **Incremento:** Inicio de sesion con linkedin, github, reddit.
+  - **Horas**: 60
+  - **Commits**: 11
+  - **LoC**:  240
+  - **Tests**: 8
+  - **Issues**: 8?? - [Historial de issues](https://github.com/decide-dialga/decide/issues?q=is%3Aissue+is%3Aclosed+assignee%3ASiiNerGia)
 
 
 
