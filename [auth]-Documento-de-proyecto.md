@@ -202,6 +202,7 @@ Proceso de consolidación de incremento funcional
 6. El coordinador realiza Pull Request de la rama conteniendo la nueva funcionalidad a la rama auth.
 7. El Pull Request dispara un despliegue en Travis CI, realizándose un análisis de código estático y métricas de calidad mediante Codacy, y se ejecutan los tests para validar los cambios.
 8. Si no ha habido ninguna incidencia con Travis CI, se realiza el merge a auth de forma satisfactoria y se cierra el issue asociado al nuevo incremento de funcionalidad.
+9. Una vez ya consolidado los cambios del nuevo incremento funcional en la rama auth, se procede a eliminar la rama inicial feature-auth/<feature_name> creada para desarrollar la nueva funcionalidad.
 
 Todo el proceso de desarrollo está prácticamente automatizado con una pipeline de integración continua con Travis CI, Codacy, Heroku.
 
