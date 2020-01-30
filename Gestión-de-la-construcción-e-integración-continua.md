@@ -1,16 +1,13 @@
-| Índice |
-|-------|
-|[Gestión de dependencias](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua#gesti%C3%B3n-de-dependencias)|
-|[Empaquetado](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua#empaquetado)|
-|[Versionado](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua#versionado)|
-|[Proceso de integración utilizado](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua#proceso-de-integraci%C3%B3n-utilizado)|
-|[Herramientas utilizadas](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua#herramientas-utilizadas)|
-|[Indicadores de calidad](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua#indicadores-de-calidad-de-los-builds-que-ha-utilizado-para-guiar-su-proceso)|
+## Índice
+
+* [Gestión de dependencias](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua#gesti%C3%B3n-de-dependencias)
+* [Empaquetado](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua#empaquetado)
+* [Versionado](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua#versionado)
+* [Proceso de integración utilizado](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua#proceso-de-integraci%C3%B3n-utilizado)
+* [Herramientas utilizadas](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua#herramientas-utilizadas)
+* [Indicadores de calidad](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua#indicadores-de-calidad-de-los-builds-que-ha-utilizado-para-guiar-su-proceso)
 
 Para garantizar la adecuada gestión de las dependencias del [proyecto Decide](https://github.com/decide-dialga/decide) y evitar problemas en el empaquetamiento del software que se entrega, se deben seguir las recomendaciones que se incluyen en los siguientes apartados.
-
----
----
 
 ## Gestión de dependencias ##
 
@@ -28,22 +25,13 @@ Como medida principal, las dependencias del proyecto se describirán en el fiche
 
 Para hacer uso de librerías externas de `CSS` o `JS`, éstas se incluirán dentro de las carpetas '/decide/static/css' y '/decide/static/js', respectivamente.
 
----
-
 Tanto para agregar recursos al archivo `requirements.txt` como para incluir librerías a las carpetas `css` y `js`, se procederá acorde a lo descrito en la [`Gestión de incidencias`](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-incidencias), solicitándose la mejora correspondiente al [**coordinador de su módulo**](https://github.com/decide-dialga/decide/wiki) y éste al gestor de la rama `master`.
-
----
----
 
 ## Empaquetado
 
 El empaquetado del código fuente se automatizará con Travis y se configurarán las variables de entorno en la propia aplicación, mientras que las instrucciones de la automatización estarán en el fichero `travis.yml`, de uso común, permitiendo realizar **releases** a los coordinadores en la rama `master`.
 
 De esta manera, un miembro de [decide-dialga](https://github.com/decide-dialga) se encargará de configurar Travis, que en cada push ejecutará el archivo `travis.yml` y servirá para evaluar los pull-requests, previos al merge de ramas.
-
-
----
----
 
 ## Versionado
 
@@ -56,9 +44,6 @@ Para el versionado se va seguir la siguiente nomenclatura:
 - YYYY : Denota el año cuando se realiza la build.
 
 De esta manera, se consigue una denominación sucesiva y que evidencia el número de contribuciones al proyecto.
-
----
----
 
 ## Proceso de integración utilizado
 
@@ -125,9 +110,6 @@ Una vez que se integra todo en `develop` y se solucionan los conflictos, se hace
 Posteriormente, se actualizarán las ramas principales de los módulos con la versión última de `develop`.
 
 El merge de la rama `develop` hacia la rama de cada subsistema se hace el domingo entre las 21:00 y las 00:00, los encargados son los [**coordinadores**](https://github.com/decide-dialga/decide/wiki) de cada subsistema.
-
----
----
 
 ## Herramientas utilizadas
 
@@ -202,9 +184,6 @@ El milestone 3 del proyecto decide del subgrupo decide-dialga, está desplegado 
 
 Se ha optado por una configuración de despliegue en Heroku desde travis, aprovechando la posibilidad de configurar en **travis.yml** su despliegue. Para ello, cuando se realiacen *push* o *pull-request* en la rama **master**, se ejecutará un build de travis que realizará un *commit* en la rama **production** y posteriormente, empleando la estrategia de despliegue mediante git en heroku, se realizará un *push* hacia el repositorio de heroku, donde se desplegará la aplicación.
 
----
----
-
 ## Indicadores de calidad de los builds que ha utilizado para guiar su proceso
 
 - **Variables no utilizadas:**
@@ -234,6 +213,3 @@ Se ha optado por una configuración de despliegue en Heroku desde travis, aprove
 - **Hacer pruebas de nuevas funcionalidades:**
 
     Los nuevos incrementos funcionales deben tener al menos una prueba creada para obtener una buena cobertura de tests.
-
----
----
