@@ -52,8 +52,8 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- 
 [Flores Cabra, Raimundo](https://github.com/orgs/decide-dialga/people/CavernaryBeast) | 60 | 20 | +170 -250 | 02 | 08 | Implementación del backend y de una interfaz de login y signup básica, Integración de GitHub con nuestro login. 
 [Guerrero Suarez, Francisco Ramón](https://github.com/orgs/decide-dialga/people/fraguerrero) | 75 | 15 | +230 | 02 | 06 | Ampliación del modelo de User de Auth de Django para soportar emails usados para autenticación con redes sociales,  Adaptación del formulario de registro para incluir emails de redes sociales 
-[Toro Ferreira, Francisco Javier](https://github.com/orgs/decide-dialga/people/JaviToro) | 50 | 20 | +150 | 02 | 08 | Implementación de inicio de sesión usando Google y Twitter. Creación de una página donde el usuario con sesión iniciada puede consultar los datos de su cuenta. Mejoras de visualización de datos de autenticación. 
-[Rosado Bornes, Victor](https://github.com/orgs/decide-dialga/people/SiiNerGia) | 50 | 15 | +160 | 08 | 08 | Implementación de inicio de sesión usando Facebook, Reddit y GitHub. 
+[Toro Ferreira, Francisco Javier](https://github.com/orgs/decide-dialga/people/JaviToro) | 60 | 20 | +150 | 02 | 08 | Implementación de inicio de sesión usando Google y Twitter. Creación de una página donde el usuario con sesión iniciada puede consultar los datos de su cuenta. Mejoras de visualización de datos de autenticación. 
+[Rosado Bornes, Victor](https://github.com/orgs/decide-dialga/people/SiiNerGia) | 60 | 15 | +160 | 08 | 08 | Implementación de inicio de sesión usando Facebook, Reddit y GitHub. 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 ### 2.1.- Evidencias de los indicadores
@@ -113,16 +113,9 @@ De la tabla anterior se han quitado líneas debido a que hay miembros del equipo
 
 Desglose por miembro y algunos enlaces que van a ayudar 
 
-- **Miembro del equipo:** [Ramírez Villalba, Fernando](https://github.com/orgs/decide-dialga/people/fhera)
-  - **Incremento:** Crear el template base para la ruta por defecto, Nueva interfaz de login para adaptarla a la librería allauth, Integración de nuestro login con el módulo de booth.  
-  - **Horas**: 52 Horas
-  - **Commits**: 12 - [Historial commits](https://github.com/decide-dialga/decide/commits?author=fhera)
-  - **LoC**: +339
-  - **Tests**: 04
-  - **Issues**: 06 - [Issues resueltas](https://github.com/decide-dialga/decide/issues?utf8=✓&q=is%3Aissue+assignee%3Afhera+)
 - **Miembro del equipo:** [Flores Cabra, Raimundo](https://github.com/orgs/decide-dialga/people/CavernaryBeast)
   - **Incremento:** Implementación del backend y de una interfaz de login y signup básica, Integración de GitHub con nuestro login.
-  - **Horas**: 50 horas (30+1+13+6)
+  - **Horas**: 60 horas
   - **Commits**: 11 [Historial commits](https://github.com/decide-dialga/decide/commits?author=CavernaryBeast)
   - **LoC**: 326++ 97--
   - **Tests:**
@@ -135,12 +128,12 @@ Desglose por miembro y algunos enlaces que van a ayudar
   - **Tests:** 02
   - **Issues:** 06 [Issues resueltas](https://github.com/decide-dialga/decide/issues?utf8=✓&q=is%3Aissue+assignee%3Afraguerrero+), [Issues resueltas M4](https://github.com/CavernaryBeast/Decide-Dialga-auth/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Afraguerrero+)
 - **Miembro del equipo:** [Toro Ferreira, Francisco Javier](https://github.com/orgs/decide-dialga/people/JaviToro)  
-  - **Incremento:** Implementación de inicio de sesión usando Facebook.  
+  - **Incremento:** Implementación de inicio de sesión usando Google y Twitter. Creación de una página donde el usuario con sesión iniciada puede consultar los datos de su cuenta. Mejoras de visualización de datos de autenticación.  
   - **Horas**: 60 horas
-  - **Commits**: 3 [Historial commits](https://github.com/decide-dialga/decide/commits?author=JaviToro)
-  - **LoC**: 240
-  - **Tests:** 00
-  - **Issues:** Resueltas 00, Asignadas 02 - [Historial de issues](https://github.com/decide-dialga/decide/issues?q=is%3Aissue+is%3Aclosed+assignee%3AJaviToro)
+  - **Commits**: 20 [Historial commits](https://github.com/CavernaryBeast/Decide-Dialga-auth/commits/develop?author=JaviToro)
+  - **LoC**: 250
+  - **Tests:** 02
+  - **Issues:** Resueltas 08, Asignadas 08 - [Historial de issues](https://github.com/CavernaryBeast/Decide-Dialga-auth/issues?q=is%3Aissue+is%3Aclosed+author%3AJaviToro)
 - **Miembro del equipo:** [Rosado Bornes, Victor](https://github.com/orgs/decide-dialga/people/SiiNerGia)
   - **Incremento:** Inicio de sesion con linkedin, github, reddit.
   - **Horas**: 60
@@ -148,8 +141,6 @@ Desglose por miembro y algunos enlaces que van a ayudar
   - **LoC**:  240
   - **Tests**: 8
   - **Issues**: 8?? - [Historial de issues](https://github.com/decide-dialga/decide/issues?q=is%3Aissue+is%3Aclosed+assignee%3ASiiNerGia)
-
-
 
 ## 3.- Integración con otros equipos
 
@@ -187,7 +178,7 @@ Los cambios que hemos realizado son:
 * Modificación del modelo de usuario estandar. Se ha creado un modelo de usuario personalizado con varios emails.
 * Integración del sistema con GitHub y con Facebook
 
-## 5.- Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+## 5.- Visión global del proceso de desarrollo
 
 En el equipo de decide-dialga-auth hemos seguido el way of working que ha sido acordado con el resto de equipos de los otros susbsistemas con los que nos hemos integrado.
 
