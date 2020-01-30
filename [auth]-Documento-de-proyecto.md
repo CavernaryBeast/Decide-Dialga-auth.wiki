@@ -198,6 +198,7 @@ Proceso de consolidación de incremento funcional
 2. Se desarrolla el incremento funcional y se hace push de la rama local al repositorio de decide-dialga.
 3. Nuestro coordinador, Raimundo, es notificado sobre la nueva funcionalidad para mergear en la rama develop.
 4. El coordinador realiza Pull Request de la rama conteniendo la nueva funcionalidad a la rama develop.
+5. El Pull Request dispara un despliegue en Travis CI, realizándose un análisis de código estático y métricas de calidad mediante Codacy, y se ejecutan los tests para validar los cambios.
 
 Todo el proceso de desarrollo está prácticamente automatizado con una pipeline de integración continua con Travis CI, Codacy, Heroku.
 
