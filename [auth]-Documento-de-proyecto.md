@@ -252,4 +252,14 @@ Una vez terminada la implementación de codigo, se haría un pull request desde 
 Este encargado revisara el pullrequest, y si es correcto y no surge ningún inconveniente, hará el merge y cerrara la issue correspondiente.
 
 ## 12.- Conclusiones y trabajo futuro
-se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+En cuanto a tecnología, aunque anteriormente la mayoría hubiéramos trabajado con Python y GitHub, supone para nosotros una novedad el uso de tecnologías como los entornos virtuales para desarrollar o Docker para la puesta en producción.
+
+De la misma manera, nos enfrentamos por primera vez a una gestión de código bien organizada y estructurada, siguiendo un workflow de GitHub adecuado. Añadiendo además dificultad al tratarse de un código ya existente, desconocido por los miembros del equipo, tanto en funcionamiento como en estructura.
+
+Respecto a la organización, si bien estamos acostumbrados a trabajar en grupo dada la experiencia previa en otras asignaturas, no lo estamos tanto a tener que colaborar con otros grupos distintos, por lo que supone una dificultad y un reto extra. Es, quizás, la parte más complicada; el hecho de combinar la evolución de distintos subsistemas y que todo siga funcionando como debe y como cada grupo pretende, sin errores ni conflictos mayores.
+
+Por suerte, la comunicación y buen ambiente tanto dentro de nuestro subsistema de Auth con el resto de subsistemas ha contribuido a que las cosas salgan bien. La implicación de los coordinadores y desarrolladores ha hecho posible que los plazos se cumplan en la mayor medida y que el trabajo propuesto quede terminado.
+
+En conclusión, todo lo mencionado aporta experiencia, madurez y un acercamiento mucho más real a lo que nos espera en el mundo laboral que lo visto en cursos anteriores. Agradecemos que, por esta parte, se nos prepare para lo que nos espera fuera, que no está lejos.
+
+En cuanto a los cambios futuros, por parte de Auth, pensamos que habría que integrar de forma mucho más eficiente y completa el tema de inicio de sesión con plataformas sociales, agilizando todo lo posible la participación en las votaciones. Por otro lado, también se podría aumentar, con fines totalmente lícitos, el número de datos que se recogen de cada usuario, para mejorar la experiencia y conseguir una aplicación mucho más funcional.
