@@ -3,12 +3,11 @@
 * ID de opera: [158](http://opera.eii.us.es/egc/public/trabajo/ver/id/158)
 * Curso escolar: 2019/2020
 * Asignatura: Evolución y gestión de la configuración
-* Milestone en el que se entrega la documentación: M3
+* Milestone en el que se entrega la documentación: M4
 
 ## Miembros del equipo
 | Miembro del equipo                                           | Desempeño                            | Ponderación |
 | ------------------------------------------------------------ | ------------------------------------ | ----------- |
-| [Ramírez Villalba, Fernando](https://github.com/orgs/decide-dialga/people/fhera)       | Desarrollador                        | 10          |
 | [Flores Cabra, Raimundo](https://github.com/orgs/decide-dialga/people/CavernaryBeast) | Desarrollador, revisor y coordinador | 10          |
 | [Guerrero Suarez, Francisco Ramón](https://github.com/orgs/decide-dialga/people/fraguerrero) | Desarrollador                        | 10           |
 | [Toro Ferreira, Francisco Javier](https://github.com/orgs/decide-dialga/people/JaviToro) | Desarrollador                        | 10           |
