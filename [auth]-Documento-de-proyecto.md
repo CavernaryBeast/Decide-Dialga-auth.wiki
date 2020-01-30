@@ -3,12 +3,11 @@
 * ID de opera: [158](http://opera.eii.us.es/egc/public/trabajo/ver/id/158)
 * Curso escolar: 2019/2020
 * Asignatura: Evolución y gestión de la configuración
-* Milestone en el que se entrega la documentación: M3
+* Milestone en el que se entrega la documentación: M4
 
 ## Miembros del equipo
 | Miembro del equipo                                           | Desempeño                            | Ponderación |
 | ------------------------------------------------------------ | ------------------------------------ | ----------- |
-| [Ramírez Villalba, Fernando](https://github.com/orgs/decide-dialga/people/fhera)       | Desarrollador                        | 10          |
 | [Flores Cabra, Raimundo](https://github.com/orgs/decide-dialga/people/CavernaryBeast) | Desarrollador, revisor y coordinador | 10          |
 | [Guerrero Suarez, Francisco Ramón](https://github.com/orgs/decide-dialga/people/fraguerrero) | Desarrollador                        | 10           |
 | [Toro Ferreira, Francisco Javier](https://github.com/orgs/decide-dialga/people/JaviToro) | Desarrollador                        | 10           |
@@ -16,9 +15,9 @@
 
 
 ## Enlaces de interés:
-* [Repositorio de código](https://github.com/decide-dialga/decide) 
-* [Sistema desplegado](https://decide-dialga-m3.herokuapp.com/) 
-* [Diario del equipo Dialga-Autenticación](https://github.com/decide-dialga/decide/wiki/[auth]-Diario-del-Equipo)
+* [Repositorio de código](https://github.com/CavernaryBeast/Decide-Dialga-auth) 
+* [Sistema desplegado](https://decide-dialga-auth.herokuapp.com/) 
+* [Diario del equipo Dialga-Autenticación](https://github.com/CavernaryBeast/Decide-Dialga-auth/wiki/%5Bauth%5D-Diario-del-Equipo)
 
 # Apartados del documento
 ## Índice
@@ -51,11 +50,10 @@ Para que este apartado sea lo más explicativo posible, vamos a resumir lo hecho
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento 
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- 
-[Ramírez Villalba, Fernando](https://github.com/orgs/decide-dialga/people/fhera) | 51 | 09 | +339 | 04 | 06 | Crear el template base para la ruta por defecto, Nueva interfaz de login para adaptarla a la librería allauth, Integración de nuestro login con el módulo de booth. 
-[Flores Cabra, Raimundo](https://github.com/orgs/decide-dialga/people/CavernaryBeast) | 50 | 08 | +161 -250 | 00 | 06 | Implementación del backend y de una interfaz de login y signup básica, Integración de GitHub con nuestro login. 
-[Guerrero Suarez, Francisco Ramón](https://github.com/orgs/decide-dialga/people/fraguerrero) | 71 | 10 | 226 | 02 | 06 | Ampliación del modelo de User de Auth de Django para soportar emails usados para autenticación con redes sociales,  Adaptación del formulario de registro para incluir emails de redes sociales 
-[Toro Ferreira, Francisco Javier](https://github.com/orgs/decide-dialga/people/JaviToro) | 40 | 20 | +140 | 00 | 08 | Implementación de inicio de sesión usando Google y Twitter. Creación de una página donde el usuario con sesión iniciada puede consultar los datos de su cuenta. Mejoras de visualización de datos de autenticación. 
-[Rosado Bornes, Victor](https://github.com/orgs/decide-dialga/people/SiiNerGia) | 40 | 15 | +150 | 08 | 08 | Implementación de inicio de sesión usando Facebook, Reddit y GitHub. 
+[Flores Cabra, Raimundo](https://github.com/orgs/decide-dialga/people/CavernaryBeast) | 50 | 08 | +161 -250 | 02 | 06 | Implementación del backend y de una interfaz de login y signup básica, Integración de GitHub con nuestro login. 
+[Guerrero Suarez, Francisco Ramón](https://github.com/orgs/decide-dialga/people/fraguerrero) | 71 | 15 | +230 | 02 | 06 | Ampliación del modelo de User de Auth de Django para soportar emails usados para autenticación con redes sociales,  Adaptación del formulario de registro para incluir emails de redes sociales 
+[Toro Ferreira, Francisco Javier](https://github.com/orgs/decide-dialga/people/JaviToro) | 40 | 20 | +150 | 02 | 08 | Implementación de inicio de sesión usando Google y Twitter. Creación de una página donde el usuario con sesión iniciada puede consultar los datos de su cuenta. Mejoras de visualización de datos de autenticación. 
+[Rosado Bornes, Victor](https://github.com/orgs/decide-dialga/people/SiiNerGia) | 40 | 15 | +160 | 08 | 08 | Implementación de inicio de sesión usando Facebook, Reddit y GitHub. 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 ### 2.1.- Evidencias de los indicadores
