@@ -194,11 +194,14 @@ En el equipo de decide-dialga-auth hemos seguido el way of working que ha sido a
 Básicamente, cada equipo tiene cierta autonomía en el desarrollo de los incrementos funcionales pertenecientes a cada subsistema, pero considerándose unas fechas determinadas en las que se congelan las ramas para subir nuevos cambios, y en la que se inicia una fase de integración de los diferentes subsistemas.
 
 Proceso de consolidación de incremento funcional
-1. Se hace checkout de la rama develop a una nueva rama local usando como nombre de la rama algún termino que sugiera la nueva feaure a desarrollar, en el siguiente formato: feature-auth/<feature_name>.
-2. Se desarrolla el incremento funcional y se hace push de la rama local al repositorio de decide-dialga.
-3. Nuestro coordinador, Raimundo, es notificado sobre la nueva funcionalidad para mergear en la rama develop.
-4. El coordinador realiza Pull Request de la rama conteniendo la nueva funcionalidad a la rama develop.
-5. El Pull Request dispara un despliegue en Travis CI, realizándose un análisis de código estático y métricas de calidad mediante Codacy, y se ejecutan los tests para validar los cambios.
+1. En primer lugar se crea un issue con las siguientes labels "auth" (subsistema autenticación), "feature" y la prioridad.
+2. Se realiza la asignación del miembro que va a implementar la nueva funcionalidad.
+3. Se hace checkout de la rama "auth" a una nueva rama local usando como nombre de la rama algún termino que sugiera la nueva feaure a desarrollar, en el siguiente formato: feature-auth/<feature_name>.
+4. Se desarrolla el incremento funcional y se hace push de la rama local al repositorio de decide-dialga.
+5. Nuestro coordinador, Raimundo, es notificado sobre la nueva funcionalidad para mergear en la rama develop.
+6. El coordinador realiza Pull Request de la rama conteniendo la nueva funcionalidad a la rama auth.
+7. El Pull Request dispara un despliegue en Travis CI, realizándose un análisis de código estático y métricas de calidad mediante Codacy, y se ejecutan los tests para validar los cambios.
+8. Si no ha habido ninguna incidencia con Travis CI, se realiza el merge a auth de forma satisfactoria y se cierra el issue asociado al nuevo incremento de funcionalidad.
 
 Todo el proceso de desarrollo está prácticamente automatizado con una pipeline de integración continua con Travis CI, Codacy, Heroku.
 
