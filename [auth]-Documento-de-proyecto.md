@@ -192,11 +192,12 @@ Los cambios que hemos realizado son:
 En el equipo de decide-dialga-auth hemos seguido el way of working que ha sido acordado con el resto de equipos de los otros susbsistemas con los que nos hemos integrado.
 
 Básicamente, cada equipo tiene cierta autonomía en el desarrollo de los incrementos funcionales pertenecientes a cada subsistema, pero considerándose unas fechas determinadas en las que se congelan las ramas para subir nuevos cambios, y en la que se inicia una fase de integración de los diferentes subsistemas.
+
 Proceso de consolidación de incremento funcional
-1-	Se hace checkout de la rama develop a una nueva rama local usando como nombre de la rama algún termino que sugiera la nueva feaure a desarrollar, en el siguiente formato: feature-auth/<feature_name>.
-2-	Se desarrolla el incremento funcional y se hace push de la rama local al repositorio de decide-dialga.
-3-	Nuestro coordinador, Raimundo, es notificado sobre la nueva funcionalidad para mergear en la rama develop.
-4-	El coordinador realiza Pull Request de la rama conteniendo la nueva funcionalidad a la rama develop.
+1. Se hace checkout de la rama develop a una nueva rama local usando como nombre de la rama algún termino que sugiera la nueva feaure a desarrollar, en el siguiente formato: feature-auth/<feature_name>.
+2. Se desarrolla el incremento funcional y se hace push de la rama local al repositorio de decide-dialga.
+3. Nuestro coordinador, Raimundo, es notificado sobre la nueva funcionalidad para mergear en la rama develop.
+4. El coordinador realiza Pull Request de la rama conteniendo la nueva funcionalidad a la rama develop.
 
 Todo el proceso de desarrollo está prácticamente automatizado con una pipeline de integración continua con Travis CI, Codacy, Heroku.
 
